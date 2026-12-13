@@ -35,5 +35,15 @@
     "jsonwebtoken": "^9.0.3",
     "lodash": "^4.18.1",
     "mongoose": "^9.11.2"
-  }
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shuaiju-ccs/MyPortfolio.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/shuaiju-ccs/MyPortfolio/issues"
+  },
+  "homepage": "https://github.com/shuaiju-ccs/MyPortfolio#readme"
 }

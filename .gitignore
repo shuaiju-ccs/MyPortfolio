@@ -6,3 +6,7 @@ dist
 package-lock.json
 .history
 .env
+.vscode/
+.env.production
+client/cypress/videos
+client/cypress/screenshots
