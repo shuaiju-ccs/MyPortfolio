@@ -17,6 +17,9 @@ export default function About() {
     // grid layout.
     <section className="space-y-2">
       <h1 className="section-title">About Me</h1>
+      <p className="text-muted mt-2">
+        Update (Assignment 4): this paragraph was deployed automatically through GitHub Actions CI/CD.
+      </p>
 
       <AboutHero />
 
